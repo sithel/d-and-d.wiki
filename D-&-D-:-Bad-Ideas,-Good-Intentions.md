@@ -5,8 +5,8 @@ PCs:
 | Character  | Race | Class | Player
 | ---- | --- | ---- | ---|
 | [[Ellywick Nackle aka Glitterbomb (?)|Ellywick]] | Gnome | Warlock | Emily M | 
-| [[George|George]] | Dragonborn | Monk | Suko | 
-| [[Justice|Justice]] | Elf | Paladin | Emily S | 
+| [George](https://docs.google.com/document/d/1VaYif2h4swcXKRx9Vu3-e__W429vHSqWhKCXdJQ_9mc/edit?usp=sharing) | Dragonborn | Monk | Suko | 
+| [Justice](https://docs.google.com/document/d/1pEyVYffnLWZDojzb9ey5O-VVwyDRZyb8gccQ_soSBTY/edit?usp=sharing) | Elf | Paladin | Emily S | 
 | [[Trouble|Trouble]] | Halfling | Rogue | Marek |
 
 Sessions:

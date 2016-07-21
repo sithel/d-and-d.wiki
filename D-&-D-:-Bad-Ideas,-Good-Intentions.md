@@ -11,8 +11,8 @@ PCs:
 
 Sessions:
 
-| Date  | Title | Summary |
-| ---- | ------------- | ---- |
-| 7/26/16 | | |
-| 7/12/16 | Session 1 / Character Creation | Peeps show up to town. Say high. Fight spots.|
+| Date  | Session | Title | Summary |
+| ---- | ----| ------------- | ---- |
+| 7/26/16 | 1 | | |
+| 7/12/16 | 0 | [Character Creation / Intro](https://docs.google.com/document/d/1UHfDRNisvQ2slczOU8omLHFrzWNoNnjqEOM7O1sjl00/edit?usp=sharing) | Peeps show up to town. Say high. Fight spots.|
 

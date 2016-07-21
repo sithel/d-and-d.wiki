@@ -16,6 +16,12 @@ Sessions:
 | 7/26/16 | 1 | | |
 | 7/12/16 | 0 | [Character Creation / Intro](https://docs.google.com/document/d/1UHfDRNisvQ2slczOU8omLHFrzWNoNnjqEOM7O1sjl00/edit?usp=sharing) | Peeps show up to town. Say hi. Fight Spots.|
 
+George's Letters Home:
+
+| Date  | Session | Title | Summary |
+| ---- | ----| ------------- | ---- |
+| 7/12/16 | 0 | [Letter #1](https://docs.google.com/document/d/15NWFqwrKWmq3oOrzzEa3TMIJEv17kmMldn3ZTFFlfqQ/edit?usp=sharing) | Muffins.  Meeting new people.  Blankets.|
+
 Music: 
 
 - [The Huts - Mogwai](https://open.spotify.com/track/1r4bdWrUS4vvrESviRIqkt) : Intro music

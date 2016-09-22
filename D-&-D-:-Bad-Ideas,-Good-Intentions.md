@@ -23,6 +23,8 @@ George's Letters Home:
 | 7/12/16 | 0 | [Letter #0](https://docs.google.com/document/d/15NWFqwrKWmq3oOrzzEa3TMIJEv17kmMldn3ZTFFlfqQ/edit?usp=sharing) | Muffins. Meeting new people. Blankets.|
 | 7/26/16 | 1 | [Letter #1](https://docs.google.com/document/d/1WqJK6jspUaO0MI4nN5OlLLW8oqJT5-voxNioSjsRIbI/edit?usp=sharing) | Being helpful. Scolding Donna.|
 | 8/23/16 | 2 | [Letter #2](https://docs.google.com/document/d/1vSbUor9yQLhddT8dSM9agGn4t1pRIgkzx6oYm8OC82g/edit?usp=sharing) | Old berries. Thieves not in chains. Defending Donna. Giant grasshoppers. Time is funny and tingles.|
+| 9/13/16 | 3 | [Letter #3](https://docs.google.com/document/d/1RRNukHYWI7_1wcxbOl9lXNOyy1SvYr4EADxCZ1S_0I4/edit?usp=sharing) | Elderly pyromaniacs. Alarming visions. James is still not ready. Grave desecration in search of loot.|
+
 
 Music: 
 
